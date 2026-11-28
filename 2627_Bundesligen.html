@@ -432,7 +432,7 @@ function boxscoreHinweis(){
 </head>
 <body data-start='bundesliga'>
 
-<h1>Bundesligen – Stand: 28.11.26 15:59:12</h1>
+<h1>Bundesligen – Stand: 28.11.26 16:06:04</h1>
 
 
 <details id='wasfindeichhier'>
@@ -801,10 +801,58 @@ Die Endziffer ist 0, es gibt keine Playoffrunde.
 <div style="margin-bottom:8px;">
     <button onclick="openAll()">Alle öffnen</button>
     <button onclick="closeAll()">Alle schließen</button>
-    <button onclick="openLivescoreDrei()">livescore_3days</button>
+    <button onclick="openLivescoreDrei()">livescore_3days</button><button class="livescore-heute" onclick="openLivescoreHeute()">livescore_heute</button>
 </div>
 
-<details class='live-drei' data-block='Live3' open><summary><b>Spiele von gestern, heute und morgen</b><span class='summary-right'>Stand: 28.11 15:59:12</span></summary><div style='margin-left:10px;'><div style='margin:4px 0 6px;'><button type='button' onclick='gruppeAuf(this)'>Alles öffnen</button><button type='button' onclick='gruppeZu(this)'>Alles schließen</button><button type='button' onclick='lsAusAufloesen()'>Auswahl live auflösen</button><button type='button' onclick='lsAusWiederherstellen()'>Auswahl Live wiederherstellen</button></div><details class='live-drei-liga live-drei-leer' data-block='drei-55802'><summary class='liga-kopf'><b>1. Bundesliga (easyCredit BBL)</b><span class='liga-meta'><span class='liga-kennung'><span class='k-stufe'>(Senioren</span><span class='k-lnr'>; LNR <span class='k-zahl'>1</span></span><span class='k-lid'>; LID <span class='k-zahl'>55802</span>)</span></span></span><span class='summary-right naechstes kein-aktuell'>kein aktuelles Spiel</span></summary><div class='livescore-list'></div></details><details class='live-drei-liga' data-block='drei-55738' open><summary class='liga-kopf'><b>1. Bundesliga (Toyota DBBL)</b><span class='liga-meta'><span class='liga-kennung'><span class='k-stufe'>(Senioren</span><span class='k-lnr'>; LNR <span class='k-zahl'>30</span></span><span class='k-lid'>; LID <span class='k-zahl'>55738</span>)</span></span></span><span class='summary-right naechstes'>Nächstes Spiel <span class='tag'>heute:</span><span class='uhr'>18:00</span></span></summary><div class='livescore-list'><div class='livescore-box' style='background:#ffdd99;' data-ls-key='28.11.2026 18:00|Alba Berlin|TK Hannover'>
+<p class='listen-stand'><b>Bundesligen</b>, Stand der Liste 28.11.2026</p><details class='live-sammel' data-block='Live' open><summary><b>LIVE</b> <span id='live-refresh'></span><span class='summary-right'>Stand: 28.11 16:06:04</span></summary><div style='margin-left:10px;'><div style='margin:4px 0 6px;'><button type='button' onclick='gruppeAuf(this)'>Alles öffnen</button><button type='button' onclick='gruppeZu(this)'>Alles schließen</button><button type='button' onclick='lsAusAufloesen()'>Auswahl live auflösen</button><button type='button' onclick='lsAusWiederherstellen()'>Auswahl Live wiederherstellen</button></div>
+<details class="legende-refresh" open>
+  <summary><b>Legende Refreshzeile</b></summary>
+  <table class="legende" id="legende-refresh">
+    <tr><th>Kürzel</th><th>Bedeutung</th><th>Zeit</th><th>Kürzel</th><th>Bedeutung</th><th>Zeit</th><th>Kürzel</th><th>Bedeutung</th><th>Zeit</th><th>in</th><th>Differenz *)</th></tr>
+    <tr>
+      <td>T</td><td>Aktuelle Zeit.</td><td id="lg-t"></td>
+      <td>L</td><td>Letzter Refresh.</td><td id="lg-l"></td>
+      <td>R</td><td>Nächster Refresh.</td><td id="lg-r"></td>
+      <td>in</td><td id="lg-in"></td>
+    </tr>
+    <tr>
+      <td>I</td><td>Stand Internet *)</td><td id="lg-i"></td>
+      <td>UA</td><td>Letzter Upload.</td><td id="lg-ua"></td>
+      <td>UN</td><td>Nächster Upload. *)</td><td id="lg-un"></td>
+      <td class="lg-grau" colspan="2"></td>
+    </tr>
+  </table>
+  <p class="legende-stern">*) Restzeit bis zum Refresh. Unter 11 Sekunden grün mit weißer Schrift.</p>
+  <p class="legende-stern">*) Jüngster Stand in der Kachel.</p>
+  <p class="legende-stern">*) Der Upload läuft alle 6 Minuten.</p>
+</details>
+<details class='live-liga' data-block='live-55749' open><summary class='liga-kopf'><b>2. DBBL Süd</b><span class='liga-meta'><span class='liga-kennung'><span class='k-stufe'>(Senioren</span><span class='k-lnr'>; LNR <span class='k-zahl'>43</span></span><span class='k-lid'>; LID <span class='k-zahl'>55749</span>)</span></span></span></summary><div class='livescore-list'><div class='livescore-box ls-aktiv ls-live ls-boxstand' style='background:#b7ebc6;' data-ls-key='28.11.2026 16:00|Rhein-Main Baskets|Falcons Bad Homburg'>
+                <div class='ls-kern'>
+                <div class='ls-row'>
+                    <div class='ls-team'>Rhein-Main Baskets</div>
+                    <div class='ls-score'>6:13</div>
+                    <div class='ls-team' style='text-align:right;'>Falcons Bad Homburg</div>
+                </div>
+                
+                <div class='ls-date'>28.11.2026 16:00</div>
+                <div class='ls-date'>Q1 6-13</div>
+                <div class='ls-date' style='display:flex; justify-content:space-between;'><span>Stand 16:05</span><span></span></div>
+                </div>
+                <div class='ls-seite'><div class='ls-vid ls-vid-geteilt'><div class='ls-vid-links'><a href='https://www.youtube.com/watch?v=RwoX9VE_Nyc' target='_blank'>Live</a></div><button type='button' class='ls-vid-aus' title='Nicht in livescore_heute' aria-label='Nicht in livescore_heute'>✕</button></div><div class='ls-box'><a href='https://toyota-dbbl.de/spiel/11485/#boxscore' target='_blank'>Boxscore</a></div></div>
+            </div></div></details><details class='live-liga' data-block='live-55746' open><summary class='liga-kopf'><b>2. DBBL Nord</b><span class='liga-meta'><span class='liga-kennung'><span class='k-stufe'>(Senioren</span><span class='k-lnr'>; LNR <span class='k-zahl'>40</span></span><span class='k-lid'>; LID <span class='k-zahl'>55746</span>)</span></span></span></summary><div class='livescore-list'><div class='livescore-box ls-aktiv ls-live ls-boxstand' style='background:#b7ebc6;' data-ls-key='28.11.2026 16:00|Eimsbütteler Turnverband|UBC Münster'>
+                <div class='ls-kern'>
+                <div class='ls-row'>
+                    <div class='ls-team'>Eimsbütteler Turnverband</div>
+                    <div class='ls-score'>4:6</div>
+                    <div class='ls-team' style='text-align:right;'>UBC Münster</div>
+                </div>
+                
+                <div class='ls-date'>28.11.2026 16:00</div>
+                <div class='ls-date'>Q1 4-6</div>
+                <div class='ls-date' style='display:flex; justify-content:space-between;'><span>Stand 16:05</span><span></span></div>
+                </div>
+                <div class='ls-seite'><div class='ls-vid ls-vid-geteilt'><div class='ls-vid-links'><a href='https://www.youtube.com/watch?v=yD8nW3E2KpM' target='_blank'>Live</a></div><button type='button' class='ls-vid-aus' title='Nicht in livescore_heute' aria-label='Nicht in livescore_heute'>✕</button></div><div class='ls-box'><a href='https://toyota-dbbl.de/spiel/11353/#boxscore' target='_blank'>Boxscore</a></div></div>
+            </div></div></details></div></details><details class='live-drei' data-block='Live3'><summary><b>Spiele von gestern, heute und morgen</b><span class='summary-right'>Stand: 28.11 16:06:04</span></summary><div style='margin-left:10px;'><div style='margin:4px 0 6px;'><button type='button' onclick='gruppeAuf(this)'>Alles öffnen</button><button type='button' onclick='gruppeZu(this)'>Alles schließen</button><button type='button' onclick='lsAusAufloesen()'>Auswahl live auflösen</button><button type='button' onclick='lsAusWiederherstellen()'>Auswahl Live wiederherstellen</button></div><details class='live-drei-liga live-drei-leer' data-block='drei-55802'><summary class='liga-kopf'><b>1. Bundesliga (easyCredit BBL)</b><span class='liga-meta'><span class='liga-kennung'><span class='k-stufe'>(Senioren</span><span class='k-lnr'>; LNR <span class='k-zahl'>1</span></span><span class='k-lid'>; LID <span class='k-zahl'>55802</span>)</span></span></span><span class='summary-right naechstes kein-aktuell'>kein aktuelles Spiel</span></summary><div class='livescore-list'></div></details><details class='live-drei-liga' data-block='drei-55738' open><summary class='liga-kopf'><b>1. Bundesliga (Toyota DBBL)</b><span class='liga-meta'><span class='liga-kennung'><span class='k-stufe'>(Senioren</span><span class='k-lnr'>; LNR <span class='k-zahl'>30</span></span><span class='k-lid'>; LID <span class='k-zahl'>55738</span>)</span></span></span><span class='summary-right naechstes'>Nächstes Spiel <span class='tag'>heute:</span><span class='uhr'>18:00</span></span></summary><div class='livescore-list'><div class='livescore-box' style='background:#ffdd99;' data-ls-key='28.11.2026 18:00|Alba Berlin|TK Hannover'>
                 <div class='ls-kern'>
                 <div class='ls-row'>
                     <div class='ls-team'>Alba Berlin</div>
@@ -869,17 +917,17 @@ Die Endziffer ist 0, es gibt keine Playoffrunde.
                 
                 </div>
                 <div class='ls-seite'><div class='ls-vid'><a href='https://www.youtube.com/watch?v=PPcTvV-TkBA' target='_blank'>Live</a></div><div class='ls-box'><a href='https://toyota-dbbl.de/spiel/11240/#boxscore' target='_blank'>Boxscore</a></div></div>
-            </div></div></details><details class='live-drei-liga live-drei-leer' data-block='drei-55811'><summary class='liga-kopf'><b>Herren ProA</b><span class='liga-meta'><span class='liga-kennung'><span class='k-stufe'>(Senioren</span><span class='k-lnr'>; LNR <span class='k-zahl'>10</span></span><span class='k-lid'>; LID <span class='k-zahl'>55811</span>)</span></span></span><span class='summary-right naechstes kein-aktuell'>kein aktuelles Spiel</span></summary><div class='livescore-list'></div></details><details class='live-drei-liga' data-block='drei-55749' open><summary class='liga-kopf'><b>2. DBBL Süd</b><span class='liga-meta'><span class='liga-kennung'><span class='k-stufe'>(Senioren</span><span class='k-lnr'>; LNR <span class='k-zahl'>43</span></span><span class='k-lid'>; LID <span class='k-zahl'>55749</span>)</span></span></span><span class='summary-right naechstes'>Nächstes Spiel <span class='tag'>heute:</span><span class='uhr'>16:00</span></span></summary><div class='livescore-list'><div class='livescore-box ls-ohne-stand' style='background:#ffdd99;' data-ls-key='28.11.2026 16:00|Rhein-Main Baskets|Falcons Bad Homburg'>
+            </div></div></details><details class='live-drei-liga live-drei-leer' data-block='drei-55811'><summary class='liga-kopf'><b>Herren ProA</b><span class='liga-meta'><span class='liga-kennung'><span class='k-stufe'>(Senioren</span><span class='k-lnr'>; LNR <span class='k-zahl'>10</span></span><span class='k-lid'>; LID <span class='k-zahl'>55811</span>)</span></span></span><span class='summary-right naechstes kein-aktuell'>kein aktuelles Spiel</span></summary><div class='livescore-list'></div></details><details class='live-drei-liga' data-block='drei-55749' open><summary class='liga-kopf'><b>2. DBBL Süd</b><span class='liga-meta'><span class='liga-kennung'><span class='k-stufe'>(Senioren</span><span class='k-lnr'>; LNR <span class='k-zahl'>43</span></span><span class='k-lid'>; LID <span class='k-zahl'>55749</span>)</span></span></span><span class='summary-right naechstes'>Nächstes Spiel <span class='tag'>heute:</span><span class='uhr'>16:30</span></span></summary><div class='livescore-list'><div class='livescore-box ls-live ls-boxstand' style='background:#ffdd99;' data-ls-key='28.11.2026 16:00|Rhein-Main Baskets|Falcons Bad Homburg'>
                 <div class='ls-kern'>
                 <div class='ls-row'>
                     <div class='ls-team'>Rhein-Main Baskets</div>
-                    <div class='ls-score'>NE</div>
+                    <div class='ls-score'>6:13</div>
                     <div class='ls-team' style='text-align:right;'>Falcons Bad Homburg</div>
                 </div>
                 
-                <div class='ls-date'>28.11.2026 16:00</div>
-                
-                
+                <div class='ls-date' style='background:#b7ebc6;display:inline-block;padding:0 3px;'>28.11.2026 16:00</div>
+                <div class='ls-date'>Q1 6-13</div>
+                <div class='ls-date' style='display:flex; justify-content:space-between;'><span>Stand 16:05</span><span></span></div>
                 </div>
                 <div class='ls-seite'><div class='ls-vid ls-vid-geteilt'><div class='ls-vid-links'><a href='https://www.youtube.com/watch?v=RwoX9VE_Nyc' target='_blank'>Live</a></div><button type='button' class='ls-vid-aus' title='Nicht in livescore_heute' aria-label='Nicht in livescore_heute'>✕</button></div><div class='ls-box'><a href='https://toyota-dbbl.de/spiel/11485/#boxscore' target='_blank'>Boxscore</a></div></div>
             </div><div class='livescore-box ls-ohne-stand' style='background:#ffdd99;' data-ls-key='28.11.2026 16:30|Lou&#x27;s Foodtruck MTV Stuttgart|USC BasCats Heidelberg'>
@@ -947,17 +995,17 @@ Die Endziffer ist 0, es gibt keine Playoffrunde.
                 
                 </div>
                 <div class='ls-seite'><div class='ls-vid'><a href='https://www.youtube.com/watch?v=aKEBWh3kD3E' target='_blank'>Live</a></div><div class='ls-box'><a href='https://toyota-dbbl.de/spiel/11489/#boxscore' target='_blank'>Boxscore</a></div></div>
-            </div></div></details><details class='live-drei-liga' data-block='drei-55746' open><summary class='liga-kopf'><b>2. DBBL Nord</b><span class='liga-meta'><span class='liga-kennung'><span class='k-stufe'>(Senioren</span><span class='k-lnr'>; LNR <span class='k-zahl'>40</span></span><span class='k-lid'>; LID <span class='k-zahl'>55746</span>)</span></span></span><span class='summary-right naechstes'>Nächstes Spiel <span class='tag'>heute:</span><span class='uhr'>16:00</span></span></summary><div class='livescore-list'><div class='livescore-box ls-ohne-stand' style='background:#ffdd99;' data-ls-key='28.11.2026 16:00|Eimsbütteler Turnverband|UBC Münster'>
+            </div></div></details><details class='live-drei-liga' data-block='drei-55746' open><summary class='liga-kopf'><b>2. DBBL Nord</b><span class='liga-meta'><span class='liga-kennung'><span class='k-stufe'>(Senioren</span><span class='k-lnr'>; LNR <span class='k-zahl'>40</span></span><span class='k-lid'>; LID <span class='k-zahl'>55746</span>)</span></span></span><span class='summary-right naechstes'>Nächstes Spiel <span class='tag'>heute:</span><span class='uhr'>18:00</span></span></summary><div class='livescore-list'><div class='livescore-box ls-live ls-boxstand' style='background:#ffdd99;' data-ls-key='28.11.2026 16:00|Eimsbütteler Turnverband|UBC Münster'>
                 <div class='ls-kern'>
                 <div class='ls-row'>
                     <div class='ls-team'>Eimsbütteler Turnverband</div>
-                    <div class='ls-score'>NE</div>
+                    <div class='ls-score'>4:6</div>
                     <div class='ls-team' style='text-align:right;'>UBC Münster</div>
                 </div>
                 
-                <div class='ls-date'>28.11.2026 16:00</div>
-                
-                
+                <div class='ls-date' style='background:#b7ebc6;display:inline-block;padding:0 3px;'>28.11.2026 16:00</div>
+                <div class='ls-date'>Q1 4-6</div>
+                <div class='ls-date' style='display:flex; justify-content:space-between;'><span>Stand 16:05</span><span></span></div>
                 </div>
                 <div class='ls-seite'><div class='ls-vid ls-vid-geteilt'><div class='ls-vid-links'><a href='https://www.youtube.com/watch?v=yD8nW3E2KpM' target='_blank'>Live</a></div><button type='button' class='ls-vid-aus' title='Nicht in livescore_heute' aria-label='Nicht in livescore_heute'>✕</button></div><div class='ls-box'><a href='https://toyota-dbbl.de/spiel/11353/#boxscore' target='_blank'>Boxscore</a></div></div>
             </div><div class='livescore-box ls-ohne-stand' style='background:#ffdd99;' data-ls-key='28.11.2026 18:00|WINGS Leverkusen|SCALA Hamburg'>
@@ -2242,18 +2290,18 @@ richt</a></td></tr>
 </summary>
 
 <div style='margin-left:10px;'>
-<details class='livescore-block'><summary><b>Livescore</b></summary><div class='livescore-list'><div style='flex:1 0 100%; font-size:12px; color:#666; margin-top:8px;'>2. DBBL Süd, gestern bis morgen</div>
-            <div class='livescore-box ls-ohne-stand' style='background:#ffdd99;' data-ls-key='28.11.2026 16:00|Rhein-Main Baskets|Falcons Bad Homburg'>
+<details class='livescore-block' open><summary><b>Livescore</b></summary><div class='livescore-list'><div style='flex:1 0 100%; font-size:12px; color:#666; margin-top:8px;'>2. DBBL Süd, gestern bis morgen</div>
+            <div class='livescore-box ls-live ls-boxstand' style='background:#ffdd99;' data-ls-key='28.11.2026 16:00|Rhein-Main Baskets|Falcons Bad Homburg'>
                 <div class='ls-kern'>
                 <div class='ls-row'>
                     <div class='ls-team'>Rhein-Main Baskets</div>
-                    <div class='ls-score'>NE</div>
+                    <div class='ls-score'>6:13</div>
                     <div class='ls-team' style='text-align:right;'>Falcons Bad Homburg</div>
                 </div>
                 
-                <div class='ls-date'>28.11.2026 16:00</div>
-                
-                
+                <div class='ls-date' style='background:#b7ebc6;display:inline-block;padding:0 3px;'>28.11.2026 16:00</div>
+                <div class='ls-date'>Q1 6-13</div>
+                <div class='ls-date' style='display:flex; justify-content:space-between;'><span>Stand 16:05</span><span></span></div>
                 </div>
                 <div class='ls-seite'><div class='ls-vid ls-vid-geteilt'><div class='ls-vid-links'><a href='https://www.youtube.com/watch?v=RwoX9VE_Nyc' target='_blank'>Live</a></div><button type='button' class='ls-vid-aus' title='Nicht in livescore_heute' aria-label='Nicht in livescore_heute'>✕</button></div><div class='ls-box'><a href='https://toyota-dbbl.de/spiel/11485/#boxscore' target='_blank'>Boxscore</a></div></div>
             </div>
@@ -2541,15 +2589,6 @@ richt</a></td></tr>
 </thead>
 <tbody>
 <tr style="background-color:#ffdd99; font-weight:bold;">
-<td>3043</td>
-<td>8</td>
-<td>28.11.2026 16:00</td>
-<td><div class="mannschaft">Rhein-Main Baskets</div></td>
-<td><div class="mannschaft">Falcons Bad Homburg</div></td>
-<td><div class="halle">Sportpark Oberlinden</div></td>
-<td class="schiedsrichter"><span class="sr-zeile"><b>SR1</b> Paul Eichhorn</span><br/><span class="sr-zeile"><b>SR2</b> Timo Meub</span></td>
-<td><a href="https://toyota-dbbl.de/spiel/11485/#boxscore" target="_blank">html</a><span style="color:green; font-weight:bold;"> ✔</span></td><td><a href="https://www.youtube.com/watch?v=RwoX9VE_Nyc" target="_blank">Live</a></td></tr>
-<tr style="background-color:#ffdd99; font-weight:bold;">
 <td>3044</td>
 <td>8</td>
 <td>28.11.2026 16:30</td>
@@ -2662,18 +2701,18 @@ richt</a></td></tr>
 </summary>
 
 <div style='margin-left:10px;'>
-<details class='livescore-block'><summary><b>Livescore</b></summary><div class='livescore-list'><div style='flex:1 0 100%; font-size:12px; color:#666; margin-top:8px;'>2. DBBL Nord, gestern bis morgen</div>
-            <div class='livescore-box ls-ohne-stand' style='background:#ffdd99;' data-ls-key='28.11.2026 16:00|Eimsbütteler Turnverband|UBC Münster'>
+<details class='livescore-block' open><summary><b>Livescore</b></summary><div class='livescore-list'><div style='flex:1 0 100%; font-size:12px; color:#666; margin-top:8px;'>2. DBBL Nord, gestern bis morgen</div>
+            <div class='livescore-box ls-live ls-boxstand' style='background:#ffdd99;' data-ls-key='28.11.2026 16:00|Eimsbütteler Turnverband|UBC Münster'>
                 <div class='ls-kern'>
                 <div class='ls-row'>
                     <div class='ls-team'>Eimsbütteler Turnverband</div>
-                    <div class='ls-score'>NE</div>
+                    <div class='ls-score'>4:6</div>
                     <div class='ls-team' style='text-align:right;'>UBC Münster</div>
                 </div>
                 
-                <div class='ls-date'>28.11.2026 16:00</div>
-                
-                
+                <div class='ls-date' style='background:#b7ebc6;display:inline-block;padding:0 3px;'>28.11.2026 16:00</div>
+                <div class='ls-date'>Q1 4-6</div>
+                <div class='ls-date' style='display:flex; justify-content:space-between;'><span>Stand 16:05</span><span></span></div>
                 </div>
                 <div class='ls-seite'><div class='ls-vid ls-vid-geteilt'><div class='ls-vid-links'><a href='https://www.youtube.com/watch?v=yD8nW3E2KpM' target='_blank'>Live</a></div><button type='button' class='ls-vid-aus' title='Nicht in livescore_heute' aria-label='Nicht in livescore_heute'>✕</button></div><div class='ls-box'><a href='https://toyota-dbbl.de/spiel/11353/#boxscore' target='_blank'>Boxscore</a></div></div>
             </div>
@@ -2973,15 +3012,6 @@ richt</a></td></tr>
 <th>Boxscore</th><th>Video</th></tr>
 </thead>
 <tbody>
-<tr style="background-color:#ffdd99; font-weight:bold;">
-<td>2043</td>
-<td>8</td>
-<td>28.11.2026 16:00</td>
-<td><div class="mannschaft">Eimsbütteler Turnverband</div></td>
-<td><div class="mannschaft">UBC Münster</div></td>
-<td><div class="halle">Sporthalle Hohe Weide</div></td>
-<td class="schiedsrichter"><span class="sr-zeile"><b>SR1</b> Bjarne Braun</span><br/><span class="sr-zeile"><b>SR2</b> Milovan Lalic</span></td>
-<td><a href="https://toyota-dbbl.de/spiel/11353/#boxscore" target="_blank">html</a><span style="color:green; font-weight:bold;"> ✔</span></td><td><a href="https://www.youtube.com/watch?v=yD8nW3E2KpM" target="_blank">Live</a></td></tr>
 <tr style="background-color:#ffdd99; font-weight:bold;">
 <td>2044</td>
 <td>8</td>
